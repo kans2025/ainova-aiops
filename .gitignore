@@ -1,0 +1,48 @@
+# 🔷 Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 🔷 Azure Functions
+bin/
+obj/
+local.settings.json
+.settings/
+.env
+
+# 🔷 Azurite (VERY IMPORTANT)
+__blobstorage__/
+__queuestorage__/
+__azurite_db*__/
+azurite/
+
+# 🔷 Logs
+logs/
+*.log
+
+# 🔷 OS files
+.DS_Store
+Thumbs.db
+
+# 🔷 IDE
+.vscode/
+.idea/
+
+# 🔷 Build / temp
+dist/
+build/
+.tmp/
+.cache/
+
+# 🔷 Coverage
+coverage/
+
+# 🔷 Secrets
+*.key
+*.pem
+*.crt
+
+# 🔷 Misc
+*.pid
+*.seed

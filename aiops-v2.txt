@@ -1,0 +1,29 @@
+aiops-v2
+aiops -v2 test scripts
+
+curl --http1.1 -X POST http://localhost:7071/api/incident/analyze-and-remediate \
+-H "Content-Type: application/json" \
+-d '{
+  "error": "CPU spike in VM",
+  "resource": "vm-01",
+  "logs": [
+    "CPU usage 95%",
+    "Memory leak suspected",
+    "Process xyz consuming high resources"
+  ],
+  "dryRun": false
+}'
+
+Test 2 
+
+curl --http1.1 http://localhost:7071/api/approvals
+
+
+TEST 3 — Approve Action
+
+curl --http1.1 -X POST http://localhost:7071/api/approvals/decision \
+-H "Content-Type: application/json" \
+-d '{
+  "id": "1777269438892",
+  "decision": "approved"
+}'
